@@ -26,8 +26,9 @@ An interactive Excel dashboard developed to analyze Amazon India electronics sal
 - Derived meaningful business insights from the analysis.
 
 ## Project Files
-- `Amazon_Electronics_Dashboard.xlsx` – Interactive Excel dashboard.
-- `Screenshots/` – Dashboard preview images.
+-  Excel file – Interactive Excel dashboard.
+-  Dashboard preview images.
+-  Report presentation
 
 ## Author
 Ancy Mathews  
